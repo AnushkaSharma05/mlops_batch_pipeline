@@ -1,0 +1,8 @@
+# Reproducibility seed — passed to numpy.random.seed()
+seed: 42
+ 
+# Rolling mean lookback window (number of periods)
+window: 5
+ 
+# Pipeline version — embedded in every metrics.json output
+version: "v1"
