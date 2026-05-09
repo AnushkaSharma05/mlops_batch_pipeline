@@ -1,0 +1,38 @@
+# .dockerignore — exclude files from the Docker build context
+# Keeping the context tight speeds up builds and avoids leaking local state.
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Generated outputs — do NOT bundle host-side artifacts into the image
+metrics.json
+run.log
+
+# Developer tooling
+.git/
+.gitignore
+.DS_Store
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# Docs / extras (not needed at runtime)
+README.md
+generate_data.py
