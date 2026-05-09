@@ -1,0 +1,18 @@
+2026-05-09T15:02:55 | INFO     | __main__ | ============================================================
+2026-05-09T15:02:55 | INFO     | __main__ | Job started  |  pipeline=signal-batch  |  version=run.py
+2026-05-09T15:02:55 | INFO     | __main__ | Args: input=data.csv  config=config.yaml  output=metrics.json  log=run.log
+2026-05-09T15:02:55 | INFO     | __main__ | ============================================================
+2026-05-09T15:02:55 | INFO     | __main__ | Loading config from: config.yaml
+2026-05-09T15:02:55 | INFO     | __main__ | Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-09T15:02:55 | INFO     | __main__ | Config validated. Keys present: ['seed', 'window', 'version']
+2026-05-09T15:02:55 | INFO     | __main__ | RNG seed set: seed=42
+2026-05-09T15:02:55 | INFO     | __main__ | Loading input data from: data.csv
+2026-05-09T15:02:55 | INFO     | __main__ | Rows loaded: 10000  |  Columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume']
+2026-05-09T15:02:55 | INFO     | __main__ | Computing rolling mean  |  window=5  |  NaN strategy=drop warm-up rows
+2026-05-09T15:02:55 | INFO     | __main__ | NaN warm-up rows dropped: 4  |  Rows remaining: 9996
+2026-05-09T15:02:55 | INFO     | __main__ | Generating binary signals  |  rule: signal=1 if close > rolling_mean
+2026-05-09T15:02:55 | INFO     | __main__ | Signals generated  |  rows=9996  |  signal_rate=0.5038
+2026-05-09T15:02:55 | INFO     | __main__ | Metrics summary: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.5038, 'latency_ms': 7, 'seed': 42, 'status': 'success'}
+2026-05-09T15:02:55 | INFO     | __main__ | Metrics written to: metrics.json
+2026-05-09T15:02:55 | INFO     | __main__ | Job completed successfully. status=success
+2026-05-09T15:02:55 | INFO     | __main__ | ============================================================
